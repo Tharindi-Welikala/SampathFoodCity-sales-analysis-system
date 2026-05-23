@@ -1,0 +1,13 @@
+branch,product,sales_week_1,sales_week_2,sales_week_3,sales_week_4,price
+Colombo Branch,Rice,1000,1200,1100,1150,50
+Colombo Branch,Milk,500,550,600,650,30
+Colombo Branch,Sugar,700,750,800,850,40
+Matara Branch,Rice,1300,1250,1200,1350,50
+Matara Branch,Milk,600,620,630,640,30
+Matara Branch,Sugar,800,810,820,830,40
+Kandy Branch,Rice,1400,1450,1500,1550,50
+Kandy Branch,Milk,700,750,760,780,30
+Kandy Branch,Sugar,900,920,940,960,40
+Jaffna Branch,Rice,1100,1120,1140,1160,50
+Jaffna Branch,Milk,480,490,500,510,30
+Jaffna Branch,Sugar,620,630,640,650,40

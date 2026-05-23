@@ -1,0 +1,39 @@
+#Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Analysis log
+analysis_log.txt
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Distribution and build files
+dist/
+build/
+*.egg-info/
+
+# Test and coverage files
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Log files
+*.log
+
+# Environment files
+.env
+
+# Assignment files
+*.pdf
+
+# OS files
+.DS_Store
+Thumbs.db
